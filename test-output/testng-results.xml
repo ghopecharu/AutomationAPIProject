@@ -1,0 +1,277 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="10" passed="10" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-02-23T17:16:20 IST" name="Default suite" finished-at="2026-02-23T17:16:38 IST" duration-ms="18336">
+    <groups>
+    </groups>
+    <test started-at="2026-02-23T17:16:20 IST" name="Default test" finished-at="2026-02-23T17:16:38 IST" duration-ms="18336">
+      <class name="com.ContactList.Tests.ContactListAPITest">
+        <test-method is-config="true" signature="setup()[pri:0, instance:com.ContactList.Tests.ContactListAPITest@1c5920df]" started-at="2026-02-23T17:16:20 IST" name="setup" finished-at="2026-02-23T17:16:21 IST" duration-ms="408" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method is-config="true" signature="setupTest(java.lang.reflect.Method)[pri:0, instance:com.ContactList.Tests.ContactListAPITest@1c5920df]" started-at="2026-02-23T17:16:21 IST" name="setupTest" finished-at="2026-02-23T17:16:21 IST" duration-ms="317" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[public void com.ContactList.Tests.ContactListAPITest.TC01_addUser()]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setupTest -->
+        <test-method signature="TC01_addUser()[pri:1, instance:com.ContactList.Tests.ContactListAPITest@1c5920df]" started-at="2026-02-23T17:16:21 IST" name="TC01_addUser" finished-at="2026-02-23T17:16:25 IST" duration-ms="4494" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- TC01_addUser -->
+        <test-method is-config="true" signature="tearDownTest(org.testng.ITestResult)[pri:0, instance:com.ContactList.Tests.ContactListAPITest@1c5920df]" started-at="2026-02-23T17:16:25 IST" name="tearDownTest" finished-at="2026-02-23T17:16:26 IST" duration-ms="303" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=TC01_addUser status=SUCCESS method=ContactListAPITest.TC01_addUser()[pri:1, instance:com.ContactList.Tests.ContactListAPITest@1c5920df] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDownTest -->
+        <test-method is-config="true" signature="setupTest(java.lang.reflect.Method)[pri:0, instance:com.ContactList.Tests.ContactListAPITest@1c5920df]" started-at="2026-02-23T17:16:26 IST" name="setupTest" finished-at="2026-02-23T17:16:26 IST" duration-ms="1" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[public void com.ContactList.Tests.ContactListAPITest.TC02_getUserProfile()]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setupTest -->
+        <test-method signature="TC02_getUserProfile()[pri:2, instance:com.ContactList.Tests.ContactListAPITest@1c5920df]" started-at="2026-02-23T17:16:26 IST" name="TC02_getUserProfile" finished-at="2026-02-23T17:16:27 IST" duration-ms="1430" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- TC02_getUserProfile -->
+        <test-method is-config="true" signature="tearDownTest(org.testng.ITestResult)[pri:0, instance:com.ContactList.Tests.ContactListAPITest@1c5920df]" started-at="2026-02-23T17:16:27 IST" name="tearDownTest" finished-at="2026-02-23T17:16:27 IST" duration-ms="12" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=TC02_getUserProfile status=SUCCESS method=ContactListAPITest.TC02_getUserProfile()[pri:2, instance:com.ContactList.Tests.ContactListAPITest@1c5920df] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDownTest -->
+        <test-method signature="TC03_UpdateUser()[pri:3, instance:com.ContactList.Tests.ContactListAPITest@1c5920df]" started-at="2026-02-23T17:16:27 IST" name="TC03_UpdateUser" finished-at="2026-02-23T17:16:28 IST" depends-on-methods="com.ContactList.Tests.ContactListAPITest.TC01_addUser" duration-ms="1335" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- TC03_UpdateUser -->
+        <test-method is-config="true" signature="setupTest(java.lang.reflect.Method)[pri:0, instance:com.ContactList.Tests.ContactListAPITest@1c5920df]" started-at="2026-02-23T17:16:27 IST" name="setupTest" finished-at="2026-02-23T17:16:27 IST" duration-ms="0" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[public void com.ContactList.Tests.ContactListAPITest.TC03_UpdateUser()]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setupTest -->
+        <test-method is-config="true" signature="tearDownTest(org.testng.ITestResult)[pri:0, instance:com.ContactList.Tests.ContactListAPITest@1c5920df]" started-at="2026-02-23T17:16:28 IST" name="tearDownTest" finished-at="2026-02-23T17:16:28 IST" duration-ms="19" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=TC03_UpdateUser status=SUCCESS method=ContactListAPITest.TC03_UpdateUser()[pri:3, instance:com.ContactList.Tests.ContactListAPITest@1c5920df] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDownTest -->
+        <test-method signature="TC04_loginUser()[pri:4, instance:com.ContactList.Tests.ContactListAPITest@1c5920df]" started-at="2026-02-23T17:16:28 IST" name="TC04_loginUser" finished-at="2026-02-23T17:16:30 IST" duration-ms="1288" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- TC04_loginUser -->
+        <test-method is-config="true" signature="setupTest(java.lang.reflect.Method)[pri:0, instance:com.ContactList.Tests.ContactListAPITest@1c5920df]" started-at="2026-02-23T17:16:28 IST" name="setupTest" finished-at="2026-02-23T17:16:28 IST" duration-ms="0" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[public void com.ContactList.Tests.ContactListAPITest.TC04_loginUser()]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setupTest -->
+        <test-method is-config="true" signature="tearDownTest(org.testng.ITestResult)[pri:0, instance:com.ContactList.Tests.ContactListAPITest@1c5920df]" started-at="2026-02-23T17:16:30 IST" name="tearDownTest" finished-at="2026-02-23T17:16:30 IST" duration-ms="19" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=TC04_loginUser status=SUCCESS method=ContactListAPITest.TC04_loginUser()[pri:4, instance:com.ContactList.Tests.ContactListAPITest@1c5920df] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDownTest -->
+        <test-method signature="TC05_addContact()[pri:5, instance:com.ContactList.Tests.ContactListAPITest@1c5920df]" started-at="2026-02-23T17:16:30 IST" name="TC05_addContact" finished-at="2026-02-23T17:16:31 IST" duration-ms="1533" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- TC05_addContact -->
+        <test-method is-config="true" signature="setupTest(java.lang.reflect.Method)[pri:0, instance:com.ContactList.Tests.ContactListAPITest@1c5920df]" started-at="2026-02-23T17:16:30 IST" name="setupTest" finished-at="2026-02-23T17:16:30 IST" duration-ms="0" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[public void com.ContactList.Tests.ContactListAPITest.TC05_addContact()]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setupTest -->
+        <test-method is-config="true" signature="tearDownTest(org.testng.ITestResult)[pri:0, instance:com.ContactList.Tests.ContactListAPITest@1c5920df]" started-at="2026-02-23T17:16:31 IST" name="tearDownTest" finished-at="2026-02-23T17:16:31 IST" duration-ms="28" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=TC05_addContact status=SUCCESS method=ContactListAPITest.TC05_addContact()[pri:5, instance:com.ContactList.Tests.ContactListAPITest@1c5920df] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDownTest -->
+        <test-method signature="TC06_getContactlist()[pri:6, instance:com.ContactList.Tests.ContactListAPITest@1c5920df]" started-at="2026-02-23T17:16:31 IST" name="TC06_getContactlist" finished-at="2026-02-23T17:16:33 IST" duration-ms="1483" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- TC06_getContactlist -->
+        <test-method is-config="true" signature="setupTest(java.lang.reflect.Method)[pri:0, instance:com.ContactList.Tests.ContactListAPITest@1c5920df]" started-at="2026-02-23T17:16:31 IST" name="setupTest" finished-at="2026-02-23T17:16:31 IST" duration-ms="0" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[public void com.ContactList.Tests.ContactListAPITest.TC06_getContactlist()]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setupTest -->
+        <test-method is-config="true" signature="tearDownTest(org.testng.ITestResult)[pri:0, instance:com.ContactList.Tests.ContactListAPITest@1c5920df]" started-at="2026-02-23T17:16:33 IST" name="tearDownTest" finished-at="2026-02-23T17:16:33 IST" duration-ms="18" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=TC06_getContactlist status=SUCCESS method=ContactListAPITest.TC06_getContactlist()[pri:6, instance:com.ContactList.Tests.ContactListAPITest@1c5920df] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDownTest -->
+        <test-method signature="TC07_getContact()[pri:7, instance:com.ContactList.Tests.ContactListAPITest@1c5920df]" started-at="2026-02-23T17:16:33 IST" name="TC07_getContact" finished-at="2026-02-23T17:16:34 IST" duration-ms="1410" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- TC07_getContact -->
+        <test-method is-config="true" signature="setupTest(java.lang.reflect.Method)[pri:0, instance:com.ContactList.Tests.ContactListAPITest@1c5920df]" started-at="2026-02-23T17:16:33 IST" name="setupTest" finished-at="2026-02-23T17:16:33 IST" duration-ms="0" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[public void com.ContactList.Tests.ContactListAPITest.TC07_getContact()]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setupTest -->
+        <test-method is-config="true" signature="tearDownTest(org.testng.ITestResult)[pri:0, instance:com.ContactList.Tests.ContactListAPITest@1c5920df]" started-at="2026-02-23T17:16:34 IST" name="tearDownTest" finished-at="2026-02-23T17:16:34 IST" duration-ms="19" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=TC07_getContact status=SUCCESS method=ContactListAPITest.TC07_getContact()[pri:7, instance:com.ContactList.Tests.ContactListAPITest@1c5920df] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDownTest -->
+        <test-method is-config="true" signature="setupTest(java.lang.reflect.Method)[pri:0, instance:com.ContactList.Tests.ContactListAPITest@1c5920df]" started-at="2026-02-23T17:16:34 IST" name="setupTest" finished-at="2026-02-23T17:16:34 IST" duration-ms="1" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[public void com.ContactList.Tests.ContactListAPITest.TC08_updateCompleteContact()]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setupTest -->
+        <test-method signature="TC08_updateCompleteContact()[pri:8, instance:com.ContactList.Tests.ContactListAPITest@1c5920df]" started-at="2026-02-23T17:16:34 IST" name="TC08_updateCompleteContact" finished-at="2026-02-23T17:16:36 IST" duration-ms="1418" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- TC08_updateCompleteContact -->
+        <test-method is-config="true" signature="tearDownTest(org.testng.ITestResult)[pri:0, instance:com.ContactList.Tests.ContactListAPITest@1c5920df]" started-at="2026-02-23T17:16:36 IST" name="tearDownTest" finished-at="2026-02-23T17:16:36 IST" duration-ms="18" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=TC08_updateCompleteContact status=SUCCESS method=ContactListAPITest.TC08_updateCompleteContact()[pri:8, instance:com.ContactList.Tests.ContactListAPITest@1c5920df] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDownTest -->
+        <test-method is-config="true" signature="setupTest(java.lang.reflect.Method)[pri:0, instance:com.ContactList.Tests.ContactListAPITest@1c5920df]" started-at="2026-02-23T17:16:36 IST" name="setupTest" finished-at="2026-02-23T17:16:36 IST" duration-ms="0" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[public void com.ContactList.Tests.ContactListAPITest.TC09_updatePartialContact()]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setupTest -->
+        <test-method signature="TC09_updatePartialContact()[pri:9, instance:com.ContactList.Tests.ContactListAPITest@1c5920df]" started-at="2026-02-23T17:16:36 IST" name="TC09_updatePartialContact" finished-at="2026-02-23T17:16:37 IST" duration-ms="1529" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- TC09_updatePartialContact -->
+        <test-method is-config="true" signature="tearDownTest(org.testng.ITestResult)[pri:0, instance:com.ContactList.Tests.ContactListAPITest@1c5920df]" started-at="2026-02-23T17:16:37 IST" name="tearDownTest" finished-at="2026-02-23T17:16:37 IST" duration-ms="52" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=TC09_updatePartialContact status=SUCCESS method=ContactListAPITest.TC09_updatePartialContact()[pri:9, instance:com.ContactList.Tests.ContactListAPITest@1c5920df] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDownTest -->
+        <test-method signature="TC10_logoutUser()[pri:10, instance:com.ContactList.Tests.ContactListAPITest@1c5920df]" started-at="2026-02-23T17:16:37 IST" name="TC10_logoutUser" finished-at="2026-02-23T17:16:38 IST" duration-ms="1049" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- TC10_logoutUser -->
+        <test-method is-config="true" signature="setupTest(java.lang.reflect.Method)[pri:0, instance:com.ContactList.Tests.ContactListAPITest@1c5920df]" started-at="2026-02-23T17:16:37 IST" name="setupTest" finished-at="2026-02-23T17:16:37 IST" duration-ms="0" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[public void com.ContactList.Tests.ContactListAPITest.TC10_logoutUser()]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setupTest -->
+        <test-method is-config="true" signature="tearDownTest(org.testng.ITestResult)[pri:0, instance:com.ContactList.Tests.ContactListAPITest@1c5920df]" started-at="2026-02-23T17:16:38 IST" name="tearDownTest" finished-at="2026-02-23T17:16:38 IST" duration-ms="26" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=TC10_logoutUser status=SUCCESS method=ContactListAPITest.TC10_logoutUser()[pri:10, instance:com.ContactList.Tests.ContactListAPITest@1c5920df] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDownTest -->
+      </class> <!-- com.ContactList.Tests.ContactListAPITest -->
+    </test> <!-- Default test -->
+  </suite> <!-- Default suite -->
+</testng-results>
